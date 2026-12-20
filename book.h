@@ -1,25 +1,29 @@
+
 #ifndef BOOK_H
 #define BOOK_H
 
 #include <string>
+using namespace std;
 
 class Book {
 private:
     int id;
-    std::string title;
-    std::string author;
+    string title;
+    string author;
     bool available;
 
 public:
-    Book(int id, const std::string& title, const std::string& author);
+    Book(int id, const string& title, const string& author);
 
     int getId() const;
-    std::string getTitle() const;
-    std::string getAuthor() const;
+    string getTitle() const;
+    string getAuthor() const;
     bool isAvailable() const;
 
-    void setAvailable(bool status);
-    void print() const;
+    void borrowBook();
+    void returnBook();
+    void displayInfo() const;
 };
 
 #endif
+
