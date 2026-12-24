@@ -1,5 +1,4 @@
 #include <iostream>
-<<<<<<< HEAD
 #include <limits>
 #include <string>
 #include "Library.h"
@@ -101,21 +100,5 @@ int main() {
                 std::cout << "Zgjedhje e pavlefshme.\n";
         }
     }
-=======
+
 #include "Library.h"
-
-int main() {
-    Library lib;
-    lib.addBook(Book(1, "Gjenerali i ushtrisë së vdekur", "Ismail Kadare"));
-    lib.addBook(Book(2, "Pallati i ëndrrave", "Ismail Kadare"));
-    lib.addMember(Member(1, "Redola"));
-
-    lib.borrowBook(1, 1);
-    lib.listBooks();
-    lib.listMembers();
-
-    lib.returnBook(1, 1);
-    lib.searchByTitle("Pallati");
->>>>>>> e25103f390cda695776aaa46d5b06b1e9d436e3e
-    return 0;
-}
